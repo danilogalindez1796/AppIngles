@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:background="@drawable/fondoespanol"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".espanol2">
+
+    <TextView
+        android:id="@+id/textEspanol2"
+        android:layout_width="370dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="60dp"
+        android:text="@string/Titulo_22"
+        android:textSize="43sp"
+        android:textColor="@color/black"
+        android:gravity="center"/>
+
+    <LinearLayout
+        android:layout_width="400dp"
+        android:layout_height="150dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/imgLetraJ"
+            android:layout_width="80dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginHorizontal="40dp"
+            android:src="@drawable/letraj" />
+        <ImageView
+            android:id="@+id/imgLetraK"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/letrak"
+            android:layout_gravity="center_vertical"/>
+        <ImageView
+            android:id="@+id/imgLetraL"
+            android:layout_width="60dp"
+            android:layout_height="100dp"
+            android:layout_marginHorizontal="20dp"
+            android:src="@drawable/letral"
+            android:layout_gravity="center_vertical"/>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="400dp"
+        android:layout_height="150dp"
+
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/imgLetraM"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_marginHorizontal="40dp"
+            android:src="@drawable/letram"
+            android:layout_gravity="center"/>
+
+        <ImageView
+            android:id="@+id/imgLetraN"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:src="@drawable/letran" />
+
+        <ImageView
+            android:id="@+id/imgLetraN2"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/letran2"
+            android:layout_gravity="center_vertical"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="400dp"
+        android:layout_height="150dp"
+        android:orientation="horizontal">
+        <ImageView
+            android:id="@+id/imgLetraO"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_marginHorizontal="40dp"
+            android:src="@drawable/letrao"
+            android:layout_gravity="center_vertical"/>
+
+        <ImageView
+            android:id="@+id/imgLetraP"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/letrap"
+            android:layout_gravity="center_vertical"/>
+
+        <ImageView
+            android:id="@+id/imgLetraQ"
+            android:layout_width="100dp"
+            android:layout_height="130dp"
+            android:src="@drawable/letraq"
+            android:layout_gravity="center_vertical"/>
+
+    </LinearLayout>
+    <Button
+        android:id="@+id/btnSiguiente3"
+        android:layout_width="250dp"
+        android:layout_height="70dp"
+        android:text="@string/titulo_1"
+        android:backgroundTint="@color/blue"
+        android:textSize="37sp"
+        android:textColor="@color/black"
+        android:layout_gravity="center"/>
+
+</LinearLayout>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gatoconbotasfondo"
+    android:orientation="vertical"
+    tools:context=".gatoconbotas">
+
+    <TextView
+        android:layout_width="310dp"
+        android:layout_height="100dp"
+        android:layout_marginLeft="80dp"
+        android:layout_marginTop="50dp"
+        android:gravity="center"
+        android:text="𝙴𝚕 𝙶𝚊𝚝𝚘 𝙲𝚘𝚗 𝙱𝚘𝚝𝚊𝚜 "
+        android:textColor="@color/black"
+        android:textSize="36sp" />
+
+    <ScrollView
+        android:layout_width="300dp"
+        android:layout_height="400dp"
+        android:layout_gravity="center">
+        <LinearLayout
+            android:layout_width="300dp"
+            android:layout_height="300dp"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="200dp"
+                android:layout_height="300dp"
+                android:layout_marginTop="40dp"
+                android:layout_gravity="center_horizontal"
+                android:src="@drawable/gatoconbotas"
+                android:layout_marginBottom="16sp"/>
+            <TextView
+                android:layout_width="289dp"
+                android:layout_height="600dp"
+                android:gravity="center"
+                android:layout_marginTop="50dp"
+                android:lineSpacingExtra="2dp"
+                android:text="Es un cuento popular sobre un joven molinero que hereda un gato astuto tras la muerte de su padre. Aunque al principio parece una herencia humilde, el gato pronto demuestra ser muy especial. Pidiendo solo un par de botas y una bolsa, el gato pone en marcha un plan para cambiar la suerte de su amo.
+El gato usa su astucia para engañar a varios personajes importantes, logrando convencer al rey de que su amo es un noble llamado (el Marqués de Carabás). A lo largo de sus aventuras, el gato captura presas para presentarlas al rey y, finalmente, enfrenta a un ogro poderoso. Mediante su ingenio, el gato consigue que el ogro se transforme en un ratón, al que luego devora, tomando posesión de su castillo.
+Gracias a las astutas maniobras del gato, el joven molinero se casa con la hija del rey y vive feliz en el castillo del ogro, convertido en un hombre rico y respetado. El cuento destaca el valor de la inteligencia y la astucia para cambiar el destino.
+"
+                 android:textColor="@color/black"
+                android:textSize="16sp" />
+
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnOK3"
+        android:layout_width="250dp"
+        android:layout_height="80dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:text="𝙽𝚊𝚛𝚛𝚊𝚌𝚒𝚘𝚗 𝚍𝚎𝚕 𝚌𝚞𝚎𝚗𝚝𝚘"
+        android:textSize="20sp"
+        android:gravity="center"/>
+</LinearLayout>
+

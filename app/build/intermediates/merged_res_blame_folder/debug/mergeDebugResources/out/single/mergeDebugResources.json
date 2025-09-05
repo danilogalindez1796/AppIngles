@@ -1,0 +1,842 @@
+[
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_mercurio.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\mercurio.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidog.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidog.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letraf.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letraf.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondouni.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondouni.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_main2.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_main2.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondoingles.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondoingles.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sol.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sol.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_jupiter.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\jupiter.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidou.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidou.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_dog.ogg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\dog.ogg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidof.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidof.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondoespanol.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondoespanol.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidot.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidot.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_main3.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_main3.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_menuapp.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_menuapp.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrat.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrat.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta9.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta9.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidoi.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidoi.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrav.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrav.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_animacion4p.mp4.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\animacion4p.mp4"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_animacion4p.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_animacion4p.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidow.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidow.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_two.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\two.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_frutas.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_frutas.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_colores.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\colores.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_animacion6p.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_animacion6p.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_animacion6p.mp4.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\animacion6p.mp4"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letras.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letras.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrae.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrae.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_narracionprincipito.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\narracionprincipito.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_gato.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\gato.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_narracionprincipe.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\narracionprincipe.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_fail.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\fail.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrah.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrah.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_animacion5p.mp4.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\animacion5p.mp4"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\anim_animacion3.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\anim\\animacion3.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondojuegoespa.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondojuegoespa.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_animacion5p.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_animacion5p.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_red.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\red.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-hdpi_logo2.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-hdpi\\logo2.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_scroll.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_scroll.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_vocales.mp4.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\vocales.mp4"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_neptuno.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\neptuno.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta7.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta7.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letran2.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letran2.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondouno.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondouno.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondojuegoingles2.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondojuegoingles2.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondofrutas.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondofrutas.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidok.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidok.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-hdpi_logo.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-hdpi\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrap.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrap.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_cat.ogg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\cat.ogg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_elprincipe.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_elprincipe.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_rojo.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\rojo.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_espanol2.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_espanol2.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrai.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrai.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidod.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidod.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\anim_animacion2.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\anim\\animacion2.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrac.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrac.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\anim_animacion1.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\anim\\animacion1.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidoq.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidoq.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_gatoconbotas.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\gatoconbotas.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letraj.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letraj.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidoj.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidoj.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrad.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrad.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidop.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidop.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_marte.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\marte.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_orange.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\orange.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_buton.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\buton.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta8.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta8.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_scroll2.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_scroll2.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_sol.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\sol.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_tablero2.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\tablero2.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letraz.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letraz.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_urano.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\urano.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_images.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\images.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_venus.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\venus.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_jupiter.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\jupiter.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_platano.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\platano.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrau.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrau.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondoanimales.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondoanimales.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_grilla.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_grilla.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_boton.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\boton.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidoe.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidoe.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidov.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidov.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_espanol3.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_espanol3.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrao.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrao.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_saturno.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\saturno.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_animacion8p.mp4.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\animacion8p.mp4"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letram.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letram.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondojuegoingles.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondojuegoingles.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_animacion8p.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_animacion8p.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta14.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta14.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidon.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidon.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondoinicio.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondoinicio.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_tablero.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\tablero.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_marte.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\marte.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta3.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta3.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_tierra.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\tierra.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_animacion2p.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_animacion2p.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_colores.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_colores.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_apple.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\apple.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_naranja.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\naranja.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidom.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidom.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondotres.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondotres.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta15.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta15.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_animacion2p.mp4.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\animacion2p.mp4"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta2.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta2.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondovocales.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondovocales.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrak.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrak.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_banana.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\banana.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_animacion4pp.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_animacion4pp.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_manzana.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\manzana.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_animacion7p.mp4.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\animacion7p.mp4"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_perro.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\perro.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letran.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letran.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_elprincipefondo.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\elprincipefondo.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_animacion7p.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_animacion7p.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_tierra.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\tierra.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_opciones.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_opciones.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondo_principal.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondo_principal.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_mouse.ogg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\mouse.ogg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidoz.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidoz.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondocolores.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondocolores.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta4.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta4.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_neptuno.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\neptuno.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_gatoconbotas.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_gatoconbotas.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondocuentos.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondocuentos.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondoentrete.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondoentrete.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidoa.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidoa.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta16.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta16.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letray.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letray.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_gatoconbotasfondo.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\gatoconbotasfondo.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidol.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidol.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondo.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondo.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_amarillo.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\amarillo.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidoo.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidoo.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondocalculadora.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondocalculadora.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta13.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta13.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_yellow.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\yellow.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_principitofondo.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\principitofondo.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_vocales.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_vocales.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta17.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta17.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidoy.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidoy.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrab.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrab.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidor.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidor.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrax.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrax.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_animacion3p.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_animacion3p.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_error.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\error.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta11.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta11.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_menuentrete.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_menuentrete.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_animacion3p.mp4.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\animacion3p.mp4"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondopreguntasmate.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondopreguntasmate.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_animacion4pp.mp4.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\animacion4pp.mp4"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondojugar.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondojugar.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidox.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidox.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta6.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta6.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letraw.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letraw.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_matematicas.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_matematicas.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letraq.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letraq.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_elprincipito.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\elprincipito.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidoc.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidoc.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_espanol1.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_espanol1.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_elprincipe.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\elprincipe.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_animales.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_animales.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_manzana.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\manzana.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_saturno.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\saturno.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_animacion1p.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_animacion1p.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta5.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta5.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_animacion1p.mp4.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\animacion1p.mp4"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letraa.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letraa.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrar.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrar.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidob.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidob.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\anim_animacion4.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\anim\\animacion4.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_correcto.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\correcto.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letrag.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letrag.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_narraciongato.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\narraciongato.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_pregunta12.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_pregunta12.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letral.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letral.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondoaprender.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondoaprender.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_jugar.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_jugar.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidoh.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidoh.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\layout_activity_elprincipito.xml.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\layout\\activity_elprincipito.xml"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_sonidos.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\sonidos.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_letraa.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\letraa.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_venus.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\venus.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_mercurio.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\mercurio.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_boton.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\boton.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_fondomenu.jpg.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\fondomenu.jpg"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_urano.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\urano.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\raw_blue.mp3.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\raw\\blue.mp3"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\drawable_azul.png.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\drawable\\azul.png"
+    },
+    {
+        "merged": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-debug-4:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\danil\\.gradle\\daemon\\8.7\\Danilo.co.miappinglesdanilo.app-main-6:\\mipmap-mdpi\\ic_launcher.webp"
+    }
+]

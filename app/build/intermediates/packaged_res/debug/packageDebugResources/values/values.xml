@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="azul">#3F51B5</color>
+    <color name="black">#FF000000</color>
+    <color name="blue">#03A9F4</color>
+    <color name="green">#03BC37</color>
+    <color name="morado">#673AB7</color>
+    <color name="red">#F40808</color>
+    <color name="splash">#499ED3</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="yellow">#FFEB3B</color>
+    <string name="Mi_App_Ingles">EDUCATION</string>
+    <string name="Titulo_10">𝙿𝚎𝚛𝚛𝚘</string>
+    <string name="Titulo_11">𝙶𝚊𝚝𝚘</string>
+    <string name="Titulo_12">𝚁𝚊𝚝𝚘𝚗</string>
+    <string name="Titulo_13">𝙽𝚊𝚛𝚊𝚗𝚓𝚊</string>
+    <string name="Titulo_14">𝙱𝚊𝚗𝚊𝚗𝚊</string>
+    <string name="Titulo_15">𝙼𝚊𝚗𝚣𝚊𝚗𝚊</string>
+    <string name="Titulo_16">𝙹𝚞𝚐𝚊𝚛</string>
+    <string name="Titulo_17">𝙰𝚙𝚛𝚎𝚗𝚍𝚎𝚛</string>
+    <string name="Titulo_18">𝙼𝚊𝚝𝚎𝚖𝚊𝚝𝚒𝚌𝚊𝚜</string>
+    <string name="Titulo_19">𝙸𝚗𝚐𝚕𝚎𝚜</string>
+    <string name="Titulo_2">!COMENZAMOS!</string>
+    <string name="Titulo_20">𝙴𝚜𝚙𝚊𝚗̃𝚘𝚕</string>
+    <string name="Titulo_21">𝚅𝚘𝚌𝚊𝚕𝚎𝚜</string>
+    <string name="Titulo_22">𝙰𝚋𝚎𝚌𝚎𝚍𝚊𝚛𝚒𝚘</string>
+    <string name="Titulo_23">𝚁𝚎𝚌𝚛𝚎𝚊𝚌𝚒𝚘𝚗</string>
+    <string name="Titulo_24"/>
+    <string name="Titulo_3">𝙼𝙴𝙽𝚄</string>
+    <string name="Titulo_4">𝙲𝚘𝚕𝚘𝚛𝚎𝚜</string>
+    <string name="Titulo_5">𝙰𝚗𝚒𝚖𝚊𝚕𝚎𝚜</string>
+    <string name="Titulo_6">𝙵𝚛𝚞𝚝𝚊𝚜</string>
+    <string name="Titulo_7">𝚁𝚘𝚓𝚘</string>
+    <string name="Titulo_8">𝙰𝚖𝚊𝚛𝚒𝚕𝚕𝚘</string>
+    <string name="Titulo_9">𝙰𝚣𝚞𝚕</string>
+    <string name="titulo_1">𝚂𝚒𝚐𝚞𝚒𝚎𝚗𝚝𝚎</string>
+    <style name="Base.Theme.MiAppInglesDanilo" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.MiAppInglesDanilo" parent="Base.Theme.MiAppInglesDanilo"/>
+</resources>

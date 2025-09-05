@@ -1,0 +1,409 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="Danilo.co.miappinglesdanilo"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <permission
+11-->[androidx.core:core:1.9.0] C:\Users\danil\.gradle\caches\transforms-4\adeabfc4125a4f51f454ce2fa5810783\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+12        android:name="Danilo.co.miappinglesdanilo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.9.0] C:\Users\danil\.gradle\caches\transforms-4\adeabfc4125a4f51f454ce2fa5810783\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.9.0] C:\Users\danil\.gradle\caches\transforms-4\adeabfc4125a4f51f454ce2fa5810783\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="Danilo.co.miappinglesdanilo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.9.0] C:\Users\danil\.gradle\caches\transforms-4\adeabfc4125a4f51f454ce2fa5810783\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.9.0] C:\Users\danil\.gradle\caches\transforms-4\adeabfc4125a4f51f454ce2fa5810783\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:5:5-163:19
+18        android:allowBackup="true"
+18-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:6:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.9.0] C:\Users\danil\.gradle\caches\transforms-4\adeabfc4125a4f51f454ce2fa5810783\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+20        android:dataExtractionRules="@xml/data_extraction_rules"
+20-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:7:9-65
+21        android:debuggable="true"
+22        android:extractNativeLibs="false"
+23        android:fullBackupContent="@xml/backup_rules"
+23-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:8:9-54
+24        android:icon="@mipmap/logo2"
+24-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:9:9-37
+25        android:label="@string/Mi_App_Ingles"
+25-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:10:9-46
+26        android:roundIcon="@mipmap/ic_launcher_round"
+26-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:11:9-54
+27        android:supportsRtl="true"
+27-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:12:9-35
+28        android:testOnly="true"
+29        android:theme="@style/Theme.MiAppInglesDanilo" >
+29-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:13:9-55
+30        <activity
+30-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:15:9-17:40
+31            android:name="Danilo.co.miappinglesdanilo.menuentrete"
+31-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:16:13-40
+32            android:exported="false" />
+32-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:17:13-37
+33        <activity
+33-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:18:9-20:40
+34            android:name="Danilo.co.miappinglesdanilo.elprincipito"
+34-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:19:13-41
+35            android:exported="false" />
+35-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:20:13-37
+36        <activity
+36-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:21:9-23:40
+37            android:name="Danilo.co.miappinglesdanilo.elprincipe"
+37-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:22:13-39
+38            android:exported="false" />
+38-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:23:13-37
+39        <activity
+39-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:24:9-26:40
+40            android:name="Danilo.co.miappinglesdanilo.gatoconbotas"
+40-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:25:13-41
+41            android:exported="false" />
+41-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:26:13-37
+42        <activity
+42-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:27:9-29:40
+43            android:name="Danilo.co.miappinglesdanilo.animacion8p"
+43-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:28:13-40
+44            android:exported="false" />
+44-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:29:13-37
+45        <activity
+45-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:30:9-32:40
+46            android:name="Danilo.co.miappinglesdanilo.animacion7p"
+46-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:31:13-40
+47            android:exported="false" />
+47-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:32:13-37
+48        <activity
+48-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:33:9-35:40
+49            android:name="Danilo.co.miappinglesdanilo.animacion6p"
+49-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:34:13-40
+50            android:exported="false" />
+50-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:35:13-37
+51        <activity
+51-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:36:9-38:40
+52            android:name="Danilo.co.miappinglesdanilo.animacion5p"
+52-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:37:13-40
+53            android:exported="false" />
+53-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:38:13-37
+54        <activity
+54-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:39:9-41:40
+55            android:name="Danilo.co.miappinglesdanilo.animacion4pp"
+55-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:40:13-41
+56            android:exported="false" />
+56-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:41:13-37
+57        <activity
+57-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:42:9-44:40
+58            android:name="Danilo.co.miappinglesdanilo.animacion4p"
+58-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:43:13-40
+59            android:exported="false" />
+59-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:44:13-37
+60        <activity
+60-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:45:9-47:40
+61            android:name="Danilo.co.miappinglesdanilo.animacion3p"
+61-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:46:13-40
+62            android:exported="false" />
+62-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:47:13-37
+63        <activity
+63-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:48:9-50:40
+64            android:name="Danilo.co.miappinglesdanilo.animacion2p"
+64-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:49:13-40
+65            android:exported="false" />
+65-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:50:13-37
+66        <activity
+66-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:51:9-53:40
+67            android:name="Danilo.co.miappinglesdanilo.animacion1p"
+67-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:52:13-40
+68            android:exported="false" />
+68-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:53:13-37
+69        <activity
+69-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:54:9-56:40
+70            android:name="Danilo.co.miappinglesdanilo.grilla"
+70-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:55:13-35
+71            android:exported="false" />
+71-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:56:13-37
+72        <activity
+72-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:57:9-59:40
+73            android:name="Danilo.co.miappinglesdanilo.scroll2"
+73-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:58:13-36
+74            android:exported="false" />
+74-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:59:13-37
+75        <activity
+75-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:60:9-62:40
+76            android:name="Danilo.co.miappinglesdanilo.scroll"
+76-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:61:13-35
+77            android:exported="false" />
+77-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:62:13-37
+78        <activity
+78-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:63:9-65:40
+79            android:name="Danilo.co.miappinglesdanilo.Vocales"
+79-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:64:13-36
+80            android:exported="false" />
+80-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:65:13-37
+81        <activity
+81-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:66:9-68:40
+82            android:name="Danilo.co.miappinglesdanilo.Pregunta18"
+82-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:67:13-39
+83            android:exported="false" />
+83-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:68:13-37
+84        <activity
+84-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:69:9-71:40
+85            android:name="Danilo.co.miappinglesdanilo.Pregunta17"
+85-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:70:13-39
+86            android:exported="false" />
+86-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:71:13-37
+87        <activity
+87-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:72:9-74:40
+88            android:name="Danilo.co.miappinglesdanilo.Pregunta16"
+88-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:73:13-39
+89            android:exported="false" />
+89-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:74:13-37
+90        <activity
+90-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:75:9-77:40
+91            android:name="Danilo.co.miappinglesdanilo.Pregunta15"
+91-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:76:13-39
+92            android:exported="false" />
+92-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:77:13-37
+93        <activity
+93-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:78:9-80:40
+94            android:name="Danilo.co.miappinglesdanilo.espanol3"
+94-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:79:13-37
+95            android:exported="false" />
+95-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:80:13-37
+96        <activity
+96-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:81:9-83:40
+97            android:name="Danilo.co.miappinglesdanilo.espanol2"
+97-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:82:13-37
+98            android:exported="false" />
+98-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:83:13-37
+99        <activity
+99-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:84:9-86:40
+100            android:name="Danilo.co.miappinglesdanilo.espanol1"
+100-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:85:13-37
+101            android:exported="false" />
+101-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:86:13-37
+102        <activity
+102-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:87:9-89:40
+103            android:name="Danilo.co.miappinglesdanilo.Pregunta14"
+103-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:88:13-39
+104            android:exported="false" />
+104-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:89:13-37
+105        <activity
+105-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:90:9-92:40
+106            android:name="Danilo.co.miappinglesdanilo.Pregunta13"
+106-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:91:13-39
+107            android:exported="false" />
+107-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:92:13-37
+108        <activity
+108-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:93:9-95:40
+109            android:name="Danilo.co.miappinglesdanilo.Pregunta12"
+109-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:94:13-39
+110            android:exported="false" />
+110-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:95:13-37
+111        <activity
+111-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:96:9-98:40
+112            android:name="Danilo.co.miappinglesdanilo.Pregunta11"
+112-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:97:13-39
+113            android:exported="false" />
+113-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:98:13-37
+114        <activity
+114-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:99:9-101:40
+115            android:name="Danilo.co.miappinglesdanilo.pregunta10"
+115-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:100:13-39
+116            android:exported="false" />
+116-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:101:13-37
+117        <activity
+117-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:102:9-104:40
+118            android:name="Danilo.co.miappinglesdanilo.main3"
+118-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:103:13-34
+119            android:exported="false" />
+119-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:104:13-37
+120        <activity
+120-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:105:9-107:40
+121            android:name="Danilo.co.miappinglesdanilo.Pregunta9"
+121-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:106:13-38
+122            android:exported="false" />
+122-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:107:13-37
+123        <activity
+123-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:108:9-110:40
+124            android:name="Danilo.co.miappinglesdanilo.Pregunta8"
+124-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:109:13-38
+125            android:exported="false" />
+125-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:110:13-37
+126        <activity
+126-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:111:9-113:40
+127            android:name="Danilo.co.miappinglesdanilo.Pregunta7"
+127-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:112:13-38
+128            android:exported="false" />
+128-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:113:13-37
+129        <activity
+129-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:114:9-116:40
+130            android:name="Danilo.co.miappinglesdanilo.Pregunta6"
+130-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:115:13-38
+131            android:exported="false" />
+131-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:116:13-37
+132        <activity
+132-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:117:9-119:40
+133            android:name="Danilo.co.miappinglesdanilo.Pregunta5"
+133-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:118:13-38
+134            android:exported="false" />
+134-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:119:13-37
+135        <activity
+135-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:120:9-122:40
+136            android:name="Danilo.co.miappinglesdanilo.Pregunta4"
+136-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:121:13-38
+137            android:exported="false" />
+137-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:122:13-37
+138        <activity
+138-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:123:9-125:40
+139            android:name="Danilo.co.miappinglesdanilo.Matematicas"
+139-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:124:13-40
+140            android:exported="false" />
+140-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:125:13-37
+141        <activity
+141-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:126:9-128:40
+142            android:name="Danilo.co.miappinglesdanilo.MainActivity2"
+142-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:127:13-42
+143            android:exported="false" />
+143-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:128:13-37
+144        <activity
+144-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:129:9-131:40
+145            android:name="Danilo.co.miappinglesdanilo.Pregunta3"
+145-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:130:13-38
+146            android:exported="false" />
+146-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:131:13-37
+147        <activity
+147-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:132:9-134:40
+148            android:name="Danilo.co.miappinglesdanilo.Pregunta2"
+148-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:133:13-38
+149            android:exported="false" />
+149-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:134:13-37
+150        <activity
+150-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:135:9-137:40
+151            android:name="Danilo.co.miappinglesdanilo.Jugar"
+151-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:136:13-34
+152            android:exported="false" />
+152-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:137:13-37
+153        <activity
+153-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:138:9-140:40
+154            android:name="Danilo.co.miappinglesdanilo.opciones"
+154-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:139:13-37
+155            android:exported="false" />
+155-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:140:13-37
+156        <activity
+156-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:141:9-143:40
+157            android:name="Danilo.co.miappinglesdanilo.Frutas"
+157-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:142:13-35
+158            android:exported="false" />
+158-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:143:13-37
+159        <activity
+159-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:144:9-146:40
+160            android:name="Danilo.co.miappinglesdanilo.Animales"
+160-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:145:13-37
+161            android:exported="false" />
+161-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:146:13-37
+162        <activity
+162-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:147:9-149:40
+163            android:name="Danilo.co.miappinglesdanilo.Colores"
+163-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:148:13-36
+164            android:exported="false" />
+164-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:149:13-37
+165        <activity
+165-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:150:9-152:40
+166            android:name="Danilo.co.miappinglesdanilo.Menuapp"
+166-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:151:13-36
+167            android:exported="false" />
+167-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:152:13-37
+168        <activity
+168-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:153:9-161:20
+169            android:name="Danilo.co.miappinglesdanilo.splash"
+169-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:154:13-35
+170            android:exported="true" >
+170-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:155:13-36
+171            <intent-filter>
+171-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:156:13-160:29
+172                <action android:name="android.intent.action.MAIN" />
+172-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:157:17-69
+172-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:157:25-66
+173
+174                <category android:name="android.intent.category.LAUNCHER" />
+174-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:159:17-77
+174-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:159:27-74
+175            </intent-filter>
+176        </activity>
+177        <activity android:name="Danilo.co.miappinglesdanilo.MainActivity" />
+177-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:162:9-50
+177-->C:\MiAppInglesDanilo\app\src\main\AndroidManifest.xml:162:19-47
+178
+179        <provider
+179-->[androidx.emoji2:emoji2:1.2.0] C:\Users\danil\.gradle\caches\transforms-4\cc2e8825541d2f049875470b16a9c3ac\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+180            android:name="androidx.startup.InitializationProvider"
+180-->[androidx.emoji2:emoji2:1.2.0] C:\Users\danil\.gradle\caches\transforms-4\cc2e8825541d2f049875470b16a9c3ac\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+181            android:authorities="Danilo.co.miappinglesdanilo.androidx-startup"
+181-->[androidx.emoji2:emoji2:1.2.0] C:\Users\danil\.gradle\caches\transforms-4\cc2e8825541d2f049875470b16a9c3ac\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+182            android:exported="false" >
+182-->[androidx.emoji2:emoji2:1.2.0] C:\Users\danil\.gradle\caches\transforms-4\cc2e8825541d2f049875470b16a9c3ac\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+183            <meta-data
+183-->[androidx.emoji2:emoji2:1.2.0] C:\Users\danil\.gradle\caches\transforms-4\cc2e8825541d2f049875470b16a9c3ac\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+184                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+184-->[androidx.emoji2:emoji2:1.2.0] C:\Users\danil\.gradle\caches\transforms-4\cc2e8825541d2f049875470b16a9c3ac\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+185                android:value="androidx.startup" />
+185-->[androidx.emoji2:emoji2:1.2.0] C:\Users\danil\.gradle\caches\transforms-4\cc2e8825541d2f049875470b16a9c3ac\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+186            <meta-data
+186-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\danil\.gradle\caches\transforms-4\da5946f3e651d51dee7f9b9000409b5c\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+187                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+187-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\danil\.gradle\caches\transforms-4\da5946f3e651d51dee7f9b9000409b5c\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+188                android:value="androidx.startup" />
+188-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\danil\.gradle\caches\transforms-4\da5946f3e651d51dee7f9b9000409b5c\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+189            <meta-data
+189-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+190                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+190-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+191                android:value="androidx.startup" />
+191-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+192        </provider>
+193
+194        <receiver
+194-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+195            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+195-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+196            android:directBootAware="false"
+196-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+197            android:enabled="true"
+197-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+198            android:exported="true"
+198-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+199            android:permission="android.permission.DUMP" >
+199-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+200            <intent-filter>
+200-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+201                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+201-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+201-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+202            </intent-filter>
+203            <intent-filter>
+203-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+204                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+204-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+204-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+205            </intent-filter>
+206            <intent-filter>
+206-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+207                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+207-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+207-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+208            </intent-filter>
+209            <intent-filter>
+209-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+210                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+210-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+210-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\danil\.gradle\caches\transforms-4\a510a8fe78ceeacfdd7152e9a59c54d4\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+211            </intent-filter>
+212        </receiver>
+213    </application>
+214
+215</manifest>

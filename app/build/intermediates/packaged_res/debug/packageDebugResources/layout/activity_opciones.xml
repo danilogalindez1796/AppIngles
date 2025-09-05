@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/fondomenu"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".opciones">
+
+    <TextView
+        android:layout_width="410dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="70dp"
+        android:text="@string/Titulo_3"
+        android:textSize="60sp"
+        android:textColor="@color/black"
+        android:gravity="center"/>
+
+    <Button
+        android:id="@+id/btnJugar"
+        android:layout_width="250dp"
+        android:backgroundTint="@color/azul"
+        android:layout_height="80dp"
+        android:layout_gravity="center"
+        android:text="@string/Titulo_16"
+        android:textSize="40sp"/>
+
+    <Button
+        android:id="@+id/btnAprender"
+        android:layout_width="250dp"
+        android:layout_height="80dp"
+        android:backgroundTint="@color/green"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        android:text="@string/Titulo_17"
+        android:textSize="40sp"/>
+    <Button
+        android:id="@+id/btnScroll"
+        android:layout_width="250dp"
+        android:layout_height="80dp"
+        android:backgroundTint="@color/red"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        android:text="@string/Titulo_23"
+        android:textSize="33sp"/>
+</LinearLayout>

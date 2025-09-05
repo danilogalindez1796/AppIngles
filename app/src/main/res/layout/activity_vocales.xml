@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@drawable/fondovocales"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Vocales">
+
+    <TextView
+        android:id="@+id/textVocales"
+        android:layout_width="410dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="100dp"
+        android:text="@string/Titulo_21"
+        android:textSize="60sp"
+        android:textColor="@color/black"
+        android:gravity="center"/>
+
+    <VideoView
+        android:id="@+id/videoVocales"
+        android:layout_width="270dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>

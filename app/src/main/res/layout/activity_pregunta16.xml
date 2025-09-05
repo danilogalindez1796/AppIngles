@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/fondojuegoespa"
+    tools:context=".Pregunta16">
+
+    <TextView
+        android:layout_width="300dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="60dp"
+        android:layout_marginLeft="58dp"
+        android:text="¿𝙲𝚞𝚊𝚗𝚝𝚊𝚜 𝚕𝚎𝚝𝚛𝚊𝚜 𝚝𝚒𝚎𝚗𝚎 𝚎𝚕 𝚊𝚋𝚎𝚌𝚎𝚍𝚊𝚛𝚒𝚘?"
+        android:textSize="30sp"
+        android:textColor="@color/black"
+        android:gravity="center"/>
+    <LinearLayout
+        android:layout_width="410dp"
+        android:layout_height="100dp"
+        android:orientation="horizontal">
+    <Button
+        android:id="@+id/btnJuegoUno16"
+        android:layout_width="130dp"
+        android:layout_height="90dp"
+        android:layout_marginLeft="60dp"
+        android:text="𝟐𝟕"
+        android:backgroundTint="@color/blue"
+        android:textSize="50sp"
+        android:textColor="@color/black"
+        android:layout_gravity="center"/>
+    <Button
+        android:id="@+id/btnJuegoDos16"
+        android:layout_width="130dp"
+        android:layout_height="90dp"
+        android:text="𝟐𝟔"
+        android:layout_marginLeft="20dp"
+        android:backgroundTint="@color/blue"
+        android:textSize="50sp"
+        android:textColor="@color/black"
+        android:layout_gravity="center"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnJuegoTres16"
+        android:layout_width="130dp"
+        android:layout_height="90dp"
+        android:text="𝟓𝟎"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="@color/blue"
+        android:textSize="50sp"
+        android:textColor="@color/black"
+        android:layout_gravity="center"/>
+    <TextView
+        android:id="@+id/textPuntos"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:text="𝙿𝚞𝚗𝚝𝚘𝚜 : 𝟎"
+        android:textColor="@color/black"
+        android:textSize="40sp" />
+
+</LinearLayout>

@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/fondouni"
+    tools:context=".scroll2">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginTop="40dp"
+        android:text="𝚂𝚒𝚜𝚝𝚎𝚖𝚊 𝚂𝚘𝚕𝚊𝚛"
+        android:textSize="45sp"
+        android:gravity="center"
+        android:textColor="@color/white"/>
+
+    <HorizontalScrollView
+        android:layout_width="300dp"
+        android:layout_height="500dp"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center">
+
+        <LinearLayout
+            android:layout_width="1700dp"
+            android:layout_height="600dp"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="300dp"
+                android:layout_height="600dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:gravity="center"
+                    android:text="NEPTUNO"
+                    android:textColor="@color/white"
+                    android:textSize="39dp" />
+
+                <ImageView
+                    android:id="@+id/imgNeptuno"
+                    android:layout_width="200dp"
+                    android:layout_height="250dp"
+                    android:layout_gravity="center"
+                    android:layout_marginHorizontal="50dp"
+                    android:src="@drawable/neptuno" />
+
+                <TextView
+                    android:layout_width="300dp"
+                    android:layout_height="250dp"
+                    android:gravity="center"
+                    android:text="Es el octavo y ultimo planeta del sistema solar, siendo uno de los mas grandes en diámetro.
+También es un gigante helado, está compuesto por hidrogeno, helio hielos de agua, amoniaco y metano lo que le da su color azul intenso. Su temperatura alcanza los -245 grados, siendo el planeta mas frio del sistema solar.
+Un día en Neptuno dura 16 horas, y tarda 165 años en completar la orbita alrededor del sol.
+"
+                    android:textColor="@color/white"
+                    android:textSize="15dp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="300dp"
+                android:layout_height="500dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:gravity="center"
+                    android:text="URANO"
+                    android:textColor="@color/white"
+                    android:textSize="39dp" />
+
+                <ImageView
+                    android:id="@+id/imgUrano"
+                    android:layout_width="200dp"
+                    android:layout_height="250dp"
+                    android:layout_marginHorizontal="50dp"
+                    android:src="@drawable/urano" />
+
+                <TextView
+                    android:layout_width="200dp"
+                    android:layout_height="240dp"
+                    android:layout_marginHorizontal="50dp"
+                    android:gravity="center"
+                    android:text="Es el séptimo planeta desde el sol, y el tercero mas grande
+Se considera un gigante helado por la cantidad hielos de agua, amoniaco y metano, lo que le da su característico color azul verdoso. Y cuenta con 27 lunas conocidas
+"
+                    android:textColor="@color/white"
+                    android:textSize="16dp" />
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="300dp"
+                android:layout_height="500dp"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="SATURNO"
+                    android:textSize="39dp"
+                    android:gravity="center"
+                    android:textColor="@color/white"/>
+
+                <ImageView
+                    android:id="@+id/imgSaturno"
+                    android:layout_width="300dp"
+                    android:layout_height="250dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:src="@drawable/saturno"/>
+                <TextView
+                    android:layout_marginHorizontal="30dp"
+                    android:layout_width="250dp"
+                    android:layout_height="200dp"
+                    android:text="Es el sexto planeta desde el sol, y el segundo mas grande del sistema solar
+Es famoso por su impresionante sistema de anillos, que están formado por partículas de helio y rocas de distintos tamaños.  Y cuenta con 83 lunas confirmadas.
+"
+                    android:textSize="16dp"
+                    android:textColor="@color/white"
+                    android:gravity="center"/>
+
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="300dp"
+                android:layout_height="500dp"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="JUPITER"
+                    android:textSize="39dp"
+                    android:gravity="center"
+                    android:textColor="@color/white"/>
+
+                <ImageView
+                    android:id="@+id/imgJupiter"
+                    android:layout_width="300dp"
+                    android:layout_height="250dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:src="@drawable/jupiter"/>
+                <TextView
+                    android:layout_marginHorizontal="30dp"
+                    android:layout_width="250dp"
+                    android:layout_height="200dp"
+                    android:text="Es el quito planeta desde el sol, y el mas grande del sistema solar.
+Tiene un sistema de anillos débiles y delgados que no son tan prominentes como saturno y cuenta con 79 lunas conocidas.
+"
+                    android:textSize="16dp"
+                    android:textColor="@color/white"
+                    android:gravity="center"/>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="300dp"
+                android:layout_height="500dp"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="MARTE"
+                    android:textSize="39dp"
+                    android:gravity="center"
+                    android:textColor="@color/white"/>
+
+                <ImageView
+                    android:id="@+id/imgMarte"
+                    android:layout_width="300dp"
+                    android:layout_height="250dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:src="@drawable/marte"/>
+                <TextView
+                    android:layout_marginHorizontal="30dp"
+                    android:layout_width="250dp"
+                    android:layout_height="200dp"
+                    android:text="Es el cuarto planeta, y mejor conocido como el planeta rojo debido al oxido de hierro en su superficie.
+Su temperatura es muy fría alcanza los -60 grados y los -125 grados
+Es un planeta rocoso lleno de volcanes gigantes, cañones profundos y valles secos, pudiendo ser un indicador de que pudo tener agua.
+"
+                    android:textSize="16dp"
+                    android:textColor="@color/white"
+                    android:gravity="center"/>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="300dp"
+                android:layout_height="500dp"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="TIERRA"
+                    android:textSize="39dp"
+                    android:gravity="center"
+                    android:textColor="@color/white"/>
+
+                <ImageView
+                    android:id="@+id/imgtierra"
+                    android:layout_width="300dp"
+                    android:layout_height="250dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:src="@drawable/tierra"/>
+                <TextView
+                    android:layout_marginHorizontal="30dp"
+                    android:layout_width="250dp"
+                    android:layout_height="200dp"
+                    android:text="Es el tercer planeta mas cercano al sol, y es el único planeta conocido que alberga vida.
+Tiene oxígeno y nitrógeno, lo que permite una biodiversidad, siendo un planeta rocoso, con una gran superficie en océanos y con una atmosfera que protege de los rayos solares.
+"
+                    android:textSize="16dp"
+                    android:textColor="@color/white"
+                    android:gravity="center"/>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="300dp"
+                android:layout_height="500dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="VENUS"
+                    android:textSize="39dp"
+                    android:gravity="center"
+                    android:textColor="@color/white"/>
+
+                <ImageView
+                    android:id="@+id/imgVenus"
+                    android:layout_width="300dp"
+                    android:layout_height="250dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:src="@drawable/venus"/>
+                <TextView
+                    android:layout_marginHorizontal="30dp"
+                    android:layout_width="250dp"
+                    android:layout_height="200dp"
+                    android:text="Es el tercer planeta mas cercano al sol, y es el único planeta conocido que alberga vida.
+Tiene oxígeno y nitrógeno, lo que permite una biodiversidad, siendo un planeta rocoso, con una gran superficie en océanos y con una atmosfera que protege de los rayos solares.
+"
+                    android:textSize="16dp"
+                    android:textColor="@color/white"
+                    android:gravity="center"/>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="300dp"
+                android:layout_height="500dp"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="MERCURIO"
+                    android:textSize="39dp"
+                    android:gravity="center"
+                    android:textColor="@color/white"/>
+
+                <ImageView
+                    android:id="@+id/imgMercurio"
+                    android:layout_width="300dp"
+                    android:layout_height="250dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:src="@drawable/mercurio"/>
+                <TextView
+                    android:layout_marginHorizontal="30dp"
+                    android:layout_width="250dp"
+                    android:layout_height="200dp"
+                    android:text="Es el planeta mas cercano al sol y el mas pequeño del sistema solar.
+Alcanza los 430 grados centígrados y en la noche desciende a 180 grados.
+En su forma física tiene cráteres, es muy parecida como a nuestra luna y a pesar de ser el planeta mas cercano al sol no es el planeta mas caliente.
+"
+                    android:textSize="16dp"
+                    android:textColor="@color/white"
+                    android:gravity="center"/>
+
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="300dp"
+                android:layout_height="500dp"
+                android:orientation="vertical">
+   <TextView
+    android:layout_width="match_parent"
+    android:layout_height="40dp"
+       android:text="SOL"
+       android:textSize="39dp"
+       android:gravity="center"
+       android:textColor="@color/white"/>
+                <ImageView
+                    android:id="@+id/imgSol"
+                    android:layout_width="300dp"
+                    android:layout_height="250dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:src="@drawable/sol"/>
+                <TextView
+                    android:layout_marginHorizontal="30dp"
+                    android:layout_width="250dp"
+                    android:layout_height="200dp"
+                    android:text="Es la estrella principal del sistema solar y la principal fuente de energía para la tierra y los demás planetas, está conformada por hidrogeno y helio, la temperatura que alcanza son los
+5.500 grados.
+"
+                    android:textSize="17dp"
+                    android:textColor="@color/white"
+                    android:gravity="center"/>
+
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+    </HorizontalScrollView>
+    <Button
+        android:id="@+id/btnOK2"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        android:visibility="invisible"
+        android:text="OK"
+        android:textSize="30sp"
+        android:gravity="center"/>
+
+</LinearLayout>

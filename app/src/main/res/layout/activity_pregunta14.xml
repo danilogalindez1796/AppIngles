@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/fondojuegoespa"
+    tools:context=".Pregunta14">
+
+
+    <TextView
+        android:layout_width="300dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="60dp"
+        android:layout_marginLeft="60dp"
+        android:text="¿𝙲𝚞𝚊𝚕 𝚎𝚜 𝚕𝚊 𝚙𝚛𝚒𝚖𝚎𝚛𝚊 𝚕𝚎𝚝𝚛𝚊 𝚍𝚎𝚕 𝚊𝚋𝚎𝚌𝚎𝚍𝚊𝚛𝚒𝚘
+?"
+        android:textSize="30sp"
+        android:textColor="@color/black"
+        android:gravity="center"/>
+    <LinearLayout
+        android:layout_width="410dp"
+        android:layout_height="100dp"
+        android:orientation="horizontal">
+
+    <Button
+        android:id="@+id/btnJuegoA14"
+        android:layout_width="130dp"
+        android:layout_height="90dp"
+        android:text="𝙰"
+        android:layout_marginLeft="60dp"
+        android:backgroundTint="@color/blue"
+        android:textSize="50sp"
+        android:textColor="@color/black"
+        android:layout_gravity="center"/>
+    <Button
+        android:id="@+id/btnJuegB14"
+        android:layout_width="130dp"
+        android:layout_height="90dp"
+        android:text="𝙱"
+        android:layout_marginLeft="20dp"
+        android:backgroundTint="@color/blue"
+        android:textSize="50sp"
+        android:textColor="@color/black"
+        android:layout_gravity="center"/>
+    </LinearLayout>
+    <Button
+        android:id="@+id/btnJuegoZ14"
+        android:layout_width="130dp"
+        android:layout_height="90dp"
+        android:text="𝚉"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="@color/blue"
+        android:textSize="50sp"
+        android:textColor="@color/black"
+        android:layout_gravity="center"/>
+
+    <TextView
+        android:id="@+id/textPuntos"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:text="𝙿𝚞𝚗𝚝𝚘𝚜 : 𝟎"
+        android:textColor="@color/black"
+        android:textSize="40sp" />
+</LinearLayout>

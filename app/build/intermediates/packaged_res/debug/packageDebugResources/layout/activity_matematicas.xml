@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@drawable/fondocalculadora"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Matematicas">
+
+    <TextView
+        android:id="@+id/textMatematicas"
+        android:layout_width="330dp"
+        android:layout_height="150dp"
+        android:layout_marginLeft="34dp"
+        android:text="@string/Titulo_18"
+        android:textSize="40sp"
+        android:textColor="@color/black"
+        android:gravity="center"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/edtNum1"
+            android:layout_width="140dp"
+            android:layout_height="150dp"
+            android:inputType="numberDecimal"
+            android:maxLength="3"
+            android:layout_marginHorizontal="40dp"
+            android:background="@drawable/tablero"
+            android:gravity="center"
+            android:textSize="50sp"/>
+
+
+
+        <EditText
+            android:id="@+id/edtNum2"
+            android:layout_width="140dp"
+            android:layout_height="150dp"
+            android:inputType="numberDecimal"
+            android:maxLength="3"
+            android:background="@drawable/tablero"
+            android:gravity="center"
+            android:textSize="50sp"/>
+
+    </LinearLayout>
+    <TextView
+        android:id="@+id/txthistorial"
+        android:layout_width="380dp"
+        android:layout_height="60dp"
+        android:layout_marginLeft="20dp"
+        android:gravity="center"
+        android:background="@drawable/tablero2"
+        android:text="Historial"
+        android:textColor="@color/black"
+        android:textSize="25sp" />
+
+    <TextView
+        android:layout_width="410dp"
+        android:layout_height="100dp"
+        android:gravity="center"
+        android:text="𝚀𝚞𝚎 𝚘𝚙𝚎𝚛𝚊𝚌𝚒𝚘𝚗 𝚍𝚎𝚜𝚎𝚊𝚜 𝚛𝚎𝚊𝚕𝚒𝚣𝚊𝚛"
+        android:textColor="@color/black"
+        android:textSize="25sp" />
+
+
+    <LinearLayout
+        android:layout_width="410dp"
+        android:layout_height="124dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnSuma"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginHorizontal="20dp"
+            android:backgroundTint="@color/green"
+            android:text="+"
+            android:textColor="@color/black"
+            android:textSize="50sp" />
+
+        <Button
+            android:id="@+id/btnResta"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginHorizontal="10dp"
+            android:backgroundTint="@color/green"
+            android:text="-"
+            android:textColor="@color/black"
+            android:textSize="50sp" />
+
+        <Button
+            android:id="@+id/btnMultiplicacion"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginHorizontal="10dp"
+            android:backgroundTint="@color/green"
+            android:text="x"
+            android:textColor="@color/black"
+            android:textSize="50sp" />
+
+        <Button
+            android:id="@+id/btnDivision"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginHorizontal="10dp"
+            android:backgroundTint="@color/green"
+            android:text="÷"
+            android:textColor="@color/black"
+            android:textSize="50sp" />
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="410dp"
+        android:layout_height="124dp"
+        android:orientation="horizontal">
+    <TextView
+        android:id="@+id/textResultado"
+        android:layout_width="280dp"
+        android:layout_height="102dp"
+        android:layout_marginHorizontal="20dp"
+        android:background="@drawable/tablero2"
+        android:gravity="center"
+        android:text="𝚛𝚎𝚜𝚞𝚕𝚝𝚊𝚍𝚘"
+        android:textColor="@color/white"
+        android:textSize="30sp" />
+        <Button
+            android:id="@+id/btnBorrar"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center_horizontal"
+            android:backgroundTint="@color/splash"
+            android:text="c"
+            android:textColor="@color/black"
+            android:textSize="50sp" />
+    </LinearLayout>
+
+</LinearLayout>

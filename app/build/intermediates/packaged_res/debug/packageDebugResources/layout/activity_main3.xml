@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondojugar"
+    android:orientation="vertical"
+    tools:context=".main3">
+
+    <TextView
+        android:layout_width="370dp"
+        android:layout_height="140dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginLeft="20dp"
+        android:text="¿𝚀𝚞𝚎 𝚖𝚊𝚝𝚎𝚛𝚒𝚊 𝚝𝚎 𝚐𝚞𝚜𝚝𝚊𝚛𝚒𝚊 𝚓𝚞𝚐𝚊𝚛?"
+        android:textSize="33sp"
+        android:textColor="@color/black"
+        android:gravity="center"/>
+    <Button
+        android:id="@+id/btnMatematicas3"
+        android:layout_width="300dp"
+        android:layout_height="90dp"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        android:text="@string/Titulo_18"
+        android:textSize="37sp"/>
+
+    <Button
+        android:id="@+id/btningles3"
+        android:layout_width="300dp"
+        android:layout_height="90dp"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        android:text="@string/Titulo_19"
+        android:textSize="40sp"/>
+
+    <Button
+        android:id="@+id/btnEspañol3"
+        android:layout_width="300dp"
+        android:layout_height="90dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:text="@string/Titulo_20"
+        android:textSize="40sp" />
+</LinearLayout>
+

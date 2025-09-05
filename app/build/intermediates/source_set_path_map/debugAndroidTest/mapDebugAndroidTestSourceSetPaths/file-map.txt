@@ -1,0 +1,6 @@
+Danilo.co.miappinglesdanilo.test.app-androidTest-0 C:\MiAppInglesDanilo\app\build\generated\res\resValues\androidTest\debug
+Danilo.co.miappinglesdanilo.test.app-mergeDebugAndroidTestResources-1 C:\MiAppInglesDanilo\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+Danilo.co.miappinglesdanilo.test.app-mergeDebugAndroidTestResources-2 C:\MiAppInglesDanilo\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+Danilo.co.miappinglesdanilo.test.app-debugAndroidTest-3 C:\MiAppInglesDanilo\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+Danilo.co.miappinglesdanilo.test.app-annotation-experimental-1.3.0-4 C:\Users\danil\.gradle\caches\transforms-4\3fd294ec633a22e6dd6b5c3f4e03cad4\transformed\annotation-experimental-1.3.0\res
+Danilo.co.miappinglesdanilo.test.app-core-1.5.0-5 C:\Users\danil\.gradle\caches\transforms-4\c9d91cc319b43c847f6619fd6237baf9\transformed\core-1.5.0\res

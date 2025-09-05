@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/principitofondo"
+    tools:context=".elprincipito">
+
+    <TextView
+        android:layout_width="310dp"
+        android:layout_height="100dp"
+        android:layout_marginLeft="60dp"
+        android:layout_marginTop="60dp"
+        android:gravity="center"
+        android:text="𝙴𝚕 𝙿𝚛𝚒𝚗𝚌𝚒𝚙𝚒𝚝𝚘 "
+        android:textColor="@color/black"
+        android:textSize="36sp" />
+
+    <ScrollView
+        android:layout_width="300dp"
+        android:layout_height="400dp"
+        android:layout_gravity="center">
+        <LinearLayout
+            android:layout_width="300dp"
+            android:layout_height="300dp"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="200dp"
+                android:layout_height="300dp"
+                android:layout_marginTop="40dp"
+                android:layout_gravity="center_horizontal"
+                android:src="@drawable/elprincipito"
+                android:layout_marginBottom="16sp"/>
+            <TextView
+                android:layout_width="289dp"
+                android:layout_height="750dp"
+                android:gravity="center"
+                android:lineSpacingExtra="2dp"
+                android:text=" Es un cuento sobre un niño que vive en un pequeño asteroide, donde cuida de su única compañera, una rosa vanidosa. Aunque la ama, se siente confundido por su comportamiento, así que decide explorar otros planetas en busca de respuestas.
+En su viaje, visita varios mundos habitados por adultos que simbolizan aspectos absurdos de la vida humana, como un rey que cree gobernar todo, un hombre vanidoso que busca solo admiración, un bebedor atrapado en su vicio, un hombre de negocios obsesionado con contar estrellas, un farolero que sigue órdenes sin pensar, y un geógrafo que nunca explora. Todos representan los defectos y las preocupaciones del mundo adulto.
+Finalmente, en la Tierra, el Principito conoce a un zorro que le enseña una valiosa lección: (Lo esencial es invisible a los ojos), y le hace entender la importancia de los vínculos, como el que tiene con su rosa. El Principito comprende que, aunque su rosa no es perfecta, es especial porque es suya y porque la ha cuidado
+"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnOK5"
+        android:layout_width="250dp"
+        android:layout_height="80dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:text="𝙽𝚊𝚛𝚛𝚊𝚌𝚒𝚘𝚗 𝚍𝚎𝚕 𝚌𝚞𝚎𝚗𝚝𝚘"
+        android:textSize="20sp"
+        android:gravity="center"/>
+
+</LinearLayout>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/logo2"
+        android:label="@string/Mi_App_Ingles"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MiAppInglesDanilo"
+        tools:targetApi="31">
+        <activity
+            android:name=".menuentrete"
+            android:exported="false" />
+        <activity
+            android:name=".elprincipito"
+            android:exported="false" />
+        <activity
+            android:name=".elprincipe"
+            android:exported="false" />
+        <activity
+            android:name=".gatoconbotas"
+            android:exported="false" />
+        <activity
+            android:name=".animacion8p"
+            android:exported="false" />
+        <activity
+            android:name=".animacion7p"
+            android:exported="false" />
+        <activity
+            android:name=".animacion6p"
+            android:exported="false" />
+        <activity
+            android:name=".animacion5p"
+            android:exported="false" />
+        <activity
+            android:name=".animacion4pp"
+            android:exported="false" />
+        <activity
+            android:name=".animacion4p"
+            android:exported="false" />
+        <activity
+            android:name=".animacion3p"
+            android:exported="false" />
+        <activity
+            android:name=".animacion2p"
+            android:exported="false" />
+        <activity
+            android:name=".animacion1p"
+            android:exported="false" />
+        <activity
+            android:name=".grilla"
+            android:exported="false" />
+        <activity
+            android:name=".scroll2"
+            android:exported="false" />
+        <activity
+            android:name=".scroll"
+            android:exported="false" />
+        <activity
+            android:name=".Vocales"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta18"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta17"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta16"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta15"
+            android:exported="false" />
+        <activity
+            android:name=".espanol3"
+            android:exported="false" />
+        <activity
+            android:name=".espanol2"
+            android:exported="false" />
+        <activity
+            android:name=".espanol1"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta14"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta13"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta12"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta11"
+            android:exported="false" />
+        <activity
+            android:name=".pregunta10"
+            android:exported="false" />
+        <activity
+            android:name=".main3"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta9"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta8"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta7"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta6"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta5"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta4"
+            android:exported="false" />
+        <activity
+            android:name=".Matematicas"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta3"
+            android:exported="false" />
+        <activity
+            android:name=".Pregunta2"
+            android:exported="false" />
+        <activity
+            android:name=".Jugar"
+            android:exported="false" />
+        <activity
+            android:name=".opciones"
+            android:exported="false" />
+        <activity
+            android:name=".Frutas"
+            android:exported="false" />
+        <activity
+            android:name=".Animales"
+            android:exported="false" />
+        <activity
+            android:name=".Colores"
+            android:exported="false" />
+        <activity
+            android:name=".Menuapp"
+            android:exported="false" />
+        <activity
+            android:name=".splash"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".MainActivity" />
+    </application>
+
+</manifest>

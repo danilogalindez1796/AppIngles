@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/elprincipefondo"
+    tools:context=".elprincipe"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="310dp"
+        android:layout_height="100dp"
+        android:layout_marginLeft="60dp"
+        android:layout_marginTop="60dp"
+        android:gravity="center"
+        android:text="𝙴𝚕 𝙿𝚛𝚒𝚗𝚌𝚒𝚙𝚎 𝙵𝚎𝚕𝚒𝚣 "
+        android:textColor="@color/black"
+        android:textSize="36sp" />
+
+    <ScrollView
+        android:layout_width="300dp"
+        android:layout_height="400dp"
+        android:layout_gravity="center">
+        <LinearLayout
+            android:layout_width="300dp"
+            android:layout_height="300dp"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="200dp"
+                android:layout_height="300dp"
+                android:layout_marginTop="40dp"
+                android:layout_gravity="center_horizontal"
+                android:src="@drawable/elprincipe"
+                android:layout_marginBottom="16sp"/>
+            <TextView
+                android:layout_width="289dp"
+                android:layout_height="1000dp"
+                android:gravity="center"
+                android:layout_marginTop="50dp"
+                android:lineSpacingExtra="2dp"
+                android:text="La historia narra la transformación espiritual de una estatua de un príncipe, adornada con joyas y oro, y su relación con una pequeña golondrina que le ayuda a hacer buenas obras.
+La estatua del Príncipe Feliz se encuentra en lo alto de una ciudad. Cuando estaba vivo, el príncipe vivía rodeado de lujos y no conocía el sufrimiento. Sin embargo, ahora, desde su posición elevada, puede ver la miseria y el dolor que padecen los habitantes. Esto lo llena de tristeza, y su corazón de plomo llora al ver tanta pobreza y sufrimiento.
+Una golondrina, que se retrasó en su migración hacia Egipto, se posa sobre la estatua. El príncipe le pide que lo ayude a aliviar el sufrimiento de las personas de la ciudad. Aunque al principio la golondrina quiere seguir su viaje, decide quedarse para ayudar al príncipe.
+Siguiendo sus instrucciones, la golondrina arranca las joyas y el oro de la estatua, distribuyéndolos entre los más necesitados: una costurera pobre, un joven escritor y una niña que vende cerillas. A medida que la golondrina realiza estas buenas acciones, la estatua pierde su brillo y belleza exterior, pero el príncipe está feliz porque está ayudando a los demás.
+Finalmente, el invierno llega, y la golondrina, debilitada por el frío, muere a los pies de la estatua. El corazón del príncipe se parte de tristeza. Al ver que la estatua se ha vuelto fea y sin valor, las autoridades de la ciudad deciden derribarla y fundirla. Sin embargo, el corazón de plomo no se derrite y es arrojado al basurero, junto al cuerpo de la golondrina.
+Al final del cuento, Dios ordena a sus ángeles que traigan a lo más preciado de la ciudad, y ellos eligen el corazón de plomo del príncipe y el cuerpo de la golondrina. Ambos son llevados al cielo, donde viven felices para siempre.
+"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnOK4"
+        android:layout_width="250dp"
+        android:layout_height="80dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:text="𝙽𝚊𝚛𝚛𝚊𝚌𝚒𝚘𝚗 𝚍𝚎𝚕 𝚌𝚞𝚎𝚗𝚝𝚘"
+        android:textSize="20sp"
+        android:gravity="center"/>
+
+</LinearLayout>
